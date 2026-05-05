@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    android:paddingTop="16dp"
+    tools:context=".ui.gestion.roles.RolesFragment">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/searchCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:cardCornerRadius="25dp"
+        app:cardElevation="2dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.SearchView
+            android:id="@+id/searchViewUsuarios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:iconifiedByDefault="false"
+            app:queryBackground="@android:color/transparent"
+            app:queryHint="Buscar por nombre..." />
+    </androidx.cardview.widget.CardView>
+
+    <HorizontalScrollView
+        android:id="@+id/scrollRoles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:scrollbars="none"
+        android:clipToPadding="false"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        app:layout_constraintTop_toBottomOf="@id/searchCard">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+<!--            <androidx.cardview.widget.CardView-->
+<!--                android:id="@+id/cardTodos"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="35dp"-->
+<!--                android:layout_margin="4dp"-->
+<!--                app:cardCornerRadius="18dp"-->
+<!--                app:cardElevation="2dp">-->
+<!--                <TextView-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    android:background="#E9ECEF"-->
+<!--                    android:gravity="center"-->
+<!--                    android:paddingStart="16dp"-->
+<!--                    android:paddingEnd="16dp"-->
+<!--                    android:text="TODOS"-->
+<!--                    android:textColor="#495057"-->
+<!--                    android:textSize="11sp"-->
+<!--                    android:textStyle="bold" />-->
+<!--            </androidx.cardview.widget.CardView>-->
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardVoluntarios"
+                android:layout_width="wrap_content"
+                android:layout_height="35dp"
+                android:layout_margin="4dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="2dp">
+                <TextView
+                    android:id="@+id/tvCountVoluntarios"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="#E0F7F3"
+                    android:gravity="center"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="VOLUNTARIOS (0)"
+                    android:textColor="#00695C"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardPasantes"
+                android:layout_width="wrap_content"
+                android:layout_height="35dp"
+                android:layout_margin="4dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="2dp">
+                <TextView
+                    android:id="@+id/tvCountPasantes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="#FFF3E6"
+                    android:gravity="center"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="PASANTES (0)"
+                    android:textColor="#965A26"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardTrabajo"
+                android:layout_width="wrap_content"
+                android:layout_height="35dp"
+                android:layout_margin="4dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="2dp">
+                <TextView
+                    android:id="@+id/tvCountTrabajo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="#FFEBEE"
+                    android:gravity="center"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="TRABAJO DIRIGIDO (0)"
+                    android:textColor="#B71C1C"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardModalidad"
+                android:layout_width="wrap_content"
+                android:layout_height="35dp"
+                android:layout_margin="4dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="2dp">
+                <TextView
+                    android:id="@+id/tvCountModalidad"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="#F3E9FF"
+                    android:gravity="center"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:text="MODALIDAD DE GRADO (0)"
+                    android:textColor="#5E35B1"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefresh"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/scrollRoles">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvUsuarios"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:listitem="@layout/item_usuario" />
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

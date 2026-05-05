@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Centro de Equinoterapia</string>
+
+    <!-- BottomBar -->
+    <string name="inicio">Inicio</string>
+    <string name="capacitacion">Capacitacion</string>
+
+    <!-- Capacitaciones -->
+    <string name="introduccion">Introducción</string>
+    <string name="Capacitacion1">Capacitacion1</string>
+    <string name="Capacitacion2">Capacitacion2</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    ..
+</resources>

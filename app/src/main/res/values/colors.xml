@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimary">#273036</color>
+    <!-- Colores -->
+    <!-- Estandar -->
+    <color name="primary">#1f1f1f</color>
+    <color name="primaryDark">#181818</color>
+    <!-- Aplicacion -->
+
+    <color name="secondary">#00BF87</color>
+    <color name="accent">#FFFFFF</color>
+
+    <color name="blue">#2C4C81</color>
+
+    <color name="black_alpha">#98000000</color>
+    <color name="azul">#3F51B5</color>
+
+    <!-- Ayuda -->
+    <color name="red">#FF0000</color>
+
+    <color name="asistencia_entrada">#2E7D32</color>
+    <color name="asistencia_salida">#C62828</color>
+    <color name="asistencia_hora">#000000</color>
+</resources>

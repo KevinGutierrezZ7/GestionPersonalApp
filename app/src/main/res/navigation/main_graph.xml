@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_grph"
+    app:startDestination="@id/inicioFragment">
+
+    <fragment
+        android:id="@+id/inicioFragment"
+        android:name="com.equinoterapia.app.ui.inicio.InicioFragment"
+        android:label="fragment_inicio"
+        tools:layout="@layout/fragment_inicio" />
+
+    <fragment
+        android:id="@+id/capacitacionFragment"
+        android:name="com.equinoterapia.app.ui.capacitacion.CapacitacionFragment"
+        android:label="fragment_capacitacion"
+        tools:layout="@layout/fragment_capacitacion" />
+
+    <fragment
+        android:id="@+id/usuarioFragment"
+        android:name="com.equinoterapia.app.ui.usuario.UsuarioFragment"
+        android:label="fragment_usuario"
+        tools:layout="@layout/fragment_usuario" />
+    <fragment
+        android:id="@+id/asistenciaFragment"
+        android:name="com.equinoterapia.app.ui.asistencia.AsistenciaFragment"
+        android:label="fragment_asistencia"
+        tools:layout="@layout/fragment_asistencia" />
+        <action
+            android:id="@+id/action_usuarioFragment_to_asistenciaFragment"
+            app:destination="@id/asistenciaFragment" />
+    <fragment
+        android:id="@+id/gestionFragment"
+        android:name="com.equinoterapia.app.ui.gestion.GestionFragment"
+        android:label="fragment_gestion"
+        tools:layout="@layout/fragment_gestion">
+        <action
+            android:id="@+id/action_gestionFragment_to_rolesFragment"
+            app:destination="@id/rolesFragment" />
+        <action
+            android:id="@+id/action_gestionFragment_to_pacienteFragment"
+            app:destination="@id/pacienteFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/rolesFragment"
+        android:name="com.equinoterapia.app.ui.gestion.roles.RolesFragment"
+        android:label="fragment_roles"
+        tools:layout="@layout/fragment_roles" />
+    <fragment
+        android:id="@+id/datosPersonalesFragment"
+        android:name="com.equinoterapia.app.ui.usuario.datosPersonales.datosPersonalesFragment"
+        android:label="Datos Personales"
+        tools:layout="@layout/fragment_datos_personales" />
+
+    <fragment
+        android:id="@+id/datosAcademicosFragment"
+        android:name="com.equinoterapia.app.ui.usuario.datosAcademicos.datosAcademicosFragment"
+        android:label="Datos Académicos"
+        tools:layout="@layout/fragment_datos_academicos" />
+
+    <fragment
+        android:id="@+id/historialAsistenciaFragment"
+        android:name="com.equinoterapia.app.ui.usuario.historial.historialFragment"
+        android:label="Historial"
+        tools:layout="@layout/fragment_historial" />
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.equinoterapia.app.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+    <fragment
+        android:id="@+id/reportesFragment"
+        android:name="com.equinoterapia.app.ui.reportes.ReportesFragment"
+        android:label="Reportes"
+        tools:layout="@layout/fragment_reportes" />
+    <fragment
+        android:id="@+id/pacienteFragment"
+        android:name="com.equinoterapia.app.ui.gestion.paciente.PacienteFragment"
+        android:label="fragment_paciente"
+        tools:layout="@layout/fragment_paciente" />
+
+
+</navigation>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/inicioFragment"
+        android:title="Inicio"
+        android:icon="@drawable/ic_inicio" />
+
+    <item
+        android:id="@+id/capacitacionFragment"
+        android:title="Capacitación"
+        android:icon="@drawable/ic_formacion" />
+
+    <item
+        android:id="@+id/usuarioFragment"
+        android:title="Perfil"
+        android:icon="@drawable/ic_usuario" />
+
+    <item
+        android:id="@+id/dashboardFragment"
+        android:title="Dashboard"
+        android:icon="@drawable/ic_dashboard" />
+
+    <item
+        android:id="@+id/gestionFragment"
+        android:title="Gestión"
+        android:icon="@drawable/ic_gestion" />
+    <item
+        android:id="@+id/reportesFragment"
+        android:title="Reportes"
+        android:icon="@drawable/ic_report" />
+
+
+
+</menu>
